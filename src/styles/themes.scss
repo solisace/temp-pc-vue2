@@ -1,0 +1,27 @@
+:root {
+  /* 定义默认值，防止 JS 未加载时样式崩塌 */
+  --primary-color: #1890ff;
+  --primary-hover-color: #40a9ff;
+  --mbg-color: #eef3f8;
+  --success-color: #177cb0;
+  --warning-color: #faad14;
+  --error-color: #f5222d;
+  --bg-color: #f5f7fa;
+  --text-color: #333333;
+  --border-color: #e4e7ed;
+  --bgtxt-color: #ffffff;
+}
+
+/* 针对特殊主题的非计算类变量（如二级背景、边框色） */
+/* JS 只能处理主色，细节差异可以在这里通过类名微调 */
+.theme-dark {
+  --bg-secondary-color: #262626;
+  --border-color: #434343;
+  --text-secondary-color: #b0b0b0;
+}
+
+.theme-default {
+  --bg-secondary-color: #ffffff;
+  --border-color: #e4e7ed;
+  --text-secondary-color: #606266;
+}
